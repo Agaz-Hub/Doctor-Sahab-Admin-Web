@@ -1,0 +1,16 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+
+@theme {
+  --color-primary: #5f6fff;
+  --color-secondary: #f8f9ff;
+  --color-accent: #4f5fef;
+}
+
+::-webkit-scrollbar{
+  @apply hidden
+}
+
+*{
+  font-family:Outfit;
+}
